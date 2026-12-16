@@ -53,7 +53,7 @@ export default function BlogIndexPage() {
       <Navbar />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        {/* Header with MedVanta Store Typography & Clean Neutral Badge (No Green Blinking) */}
+        {/* Header with MedVenta Store Typography & Clean Neutral Badge (No Green Blinking) */}
         <div className="mb-12 text-center">
           <div className="badge-pill mb-3">
             Peer-Reviewed Clinical &amp; Export Intelligence
