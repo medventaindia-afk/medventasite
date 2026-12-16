@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
           url: `https://www.medventa.in/cdn/shop/blog/${post.slug}.webp`,
           width: 1200,
           height: 675,
-          alt: post.image_alt || `${post.title} - MedVanta India`,
+          alt: post.image_alt || `${post.title} - MedVenta India`,
         }
       ],
     },
@@ -292,14 +292,14 @@ export default function BlogPostDetailPage({ params }: PageProps) {
               <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-900">
                 <img
                   src={post.featured_image || `/cdn/shop/blog/${post.slug}.webp`}
-                  alt={post.image_alt || `${post.title} - Institutional Medical Procurement MedVanta`}
+                  alt={post.image_alt || `${post.title} - Institutional Medical Procurement MedVenta`}
                   className="h-full w-full object-cover"
                   loading="eager"
                 />
                 <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent p-4 sm:p-5 flex flex-wrap items-center justify-between gap-2 text-white">
                   <span className="text-xs font-semibold tracking-wide flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-emerald-400"></span>
-                    Verified Clinical Procurement Specimen &bull; MedVanta Healthcare Network
+                    Verified Clinical Procurement Specimen &bull; MedVenta Healthcare Network
                   </span>
                   <span className="text-[11px] text-slate-300 font-mono">
                     ISO 13485:2016 &bull; CDSCO Class C &bull; CE 0123
