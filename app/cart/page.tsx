@@ -49,7 +49,7 @@ export default function CartPage() {
               </div>
               <h2 style={{ fontSize: '22px', fontWeight: 700, color: '#1d1d1d', marginBottom: '10px' }}>Your Cart is Empty</h2>
               <p style={{ color: '#666', fontSize: '15px', maxWidth: '440px', margin: '0 auto 24px', lineHeight: 1.5 }}>
-                Browse our catalog of over 350,000 global medical and surgical supplies to add products to your order.
+                Browse our catalog of over 24,000 global medical and surgical supplies to add products to your order.
               </p>
               <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
                 <Link
