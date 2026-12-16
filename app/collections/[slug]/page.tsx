@@ -38,7 +38,7 @@ export async function generateMetadata({
   return {
     title,
     description:
-      'Over 350,000 US FDA-approved and CE-marked medical supplies, surgical sutures, vascular access catheters, and diagnostic consumables for hospital procurement across India.',
+      'Over 24,000 US FDA-approved and CE-marked medical supplies, surgical sutures, vascular access catheters, and diagnostic consumables for hospital procurement across India.',
     alternates: {
       canonical: cleanCanonical,
     },
