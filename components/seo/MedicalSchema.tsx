@@ -8,7 +8,7 @@ export default function MedicalSchema() {
     legalName: 'Medventa Healthcare Solutions',
     url: 'https://medventa.in',
     logo: 'https://medventa.in/logo.png',
-    description: 'Premier B2B healthcare distributor and medical equipment supplier in India, providing over 350,000 surgical supplies, sutures, lab consumables, catheters, and advanced wound care products to hospitals and clinics across Delhi NCR, Mumbai, Bengaluru, and pan-India.',
+    description: 'Premier B2B healthcare distributor and medical equipment supplier in India, providing over 24,000 surgical supplies, sutures, lab consumables, catheters, and advanced wound care products to hospitals and clinics across Delhi NCR, Mumbai, Bengaluru, and pan-India.',
     telephone: '+918368490741',
     email: 'info@medventa.in',
     address: {
