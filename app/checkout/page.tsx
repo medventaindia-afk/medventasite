@@ -167,7 +167,7 @@ export default function CheckoutPage() {
           <Link href="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
             <img
               src="/cdn/shop/files/ChatGPT_Image_Aug_13_2025_10_35_46_AM_1_579x173.png?v=1755106616"
-              alt="MedVanta"
+              alt="MedVenta"
               style={{ maxHeight: '44px', width: 'auto' }}
             />
           </Link>
