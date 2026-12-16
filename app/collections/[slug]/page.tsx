@@ -50,7 +50,13 @@ export async function generateMetadata({
 }
 
 export default async function CollectionSlugPage({ params }: CollectionPageProps) {
-  const page = await getShopifyCatalogPage({ first: 48 });
+  const CATEGORY_SEARCH: Record<string, string> = {
+    'surgical-supplies': 'surgical', 'laboratory-equipment': 'laboratory', sutures: 'suture',
+    'sutures-wound-closure': 'suture', diagnostics: 'diagnostic', catheters: 'catheter',
+    nephrology: 'dialysis', 'wound-care': 'wound',
+  };
+  const search = CATEGORY_SEARCH[(params.slug || 'all').toLowerCase()] || '';
+  const page = await getShopifyCatalogPage({ first: 48, search });
   return (
     <CollectionClient
       params={params}
