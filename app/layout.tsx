@@ -13,7 +13,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: 'MedVenta India | Institutional Medical Supplies & Surgical Consumables Portal',
-  description: 'India\'s leading institutional healthcare procurement portal. Sourcing over 350,000 surgical sutures, vascular access catheters, diagnostic tubes, and clinical hospital equipment with pan-India express delivery.',
+  description: 'India\'s leading institutional healthcare procurement portal. Sourcing over 24,000 surgical sutures, vascular access catheters, diagnostic tubes, and clinical hospital equipment with pan-India express delivery.',
   metadataBase: new URL('https://www.medventa.in'),
   keywords: [
     'medical supplies India',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'MedVenta India | Institutional Medical Supplies & Healthcare Portal',
-    description: 'Over 350,000 World-Class Healthcare Products – Sourced Globally. Serving Hospitals, Clinics & Healthcare Professionals Across India.',
+    description: 'Over 24,000 World-Class Healthcare Products – Sourced Globally. Serving Hospitals, Clinics & Healthcare Professionals Across India.',
     url: 'https://www.medventa.in',
     siteName: 'MedVenta India',
     locale: 'en_IN',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'MedVenta India | Institutional Medical Supplies',
-    description: 'Sourcing over 350,000 surgical sutures, vascular catheters, diagnostic tubes & hospital equipment pan-India.',
+    description: 'Sourcing over 24,000 surgical sutures, vascular catheters, diagnostic tubes & hospital equipment pan-India.',
     images: ['https://www.medventa.in/cdn/shop/files/ChatGPT_Image_Aug_13_2025_02_02_46_PM_1536x564.png'],
   },
   icons: {
