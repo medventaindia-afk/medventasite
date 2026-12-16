@@ -13,8 +13,8 @@ interface SearchPageProps {
 }
 
 export const metadata = {
-  title: 'Search Medical Supplies & Equipment | MedVanta India',
-  description: 'Search MedVanta catalog for institutional medical consumables, surgical sutures, vascular access, and diagnostic equipment.',
+  title: 'Search Medical Supplies & Equipment | MedVenta India',
+  description: 'Search MedVenta catalog for institutional medical consumables, surgical sutures, vascular access, and diagnostic equipment.',
   alternates: {
     canonical: 'https://www.medventa.in/search',
   },
@@ -135,7 +135,7 @@ export default function SearchPage({ searchParams }: SearchPageProps) {
                       <span style={{ fontSize: '17px', fontWeight: 800, color: '#0f2d4e' }}>₹{product.price.toLocaleString('en-IN')}</span>
                     </div>
                     <Link
-                      href={`https://wa.me/919958044704?text=Hello%20MedVanta%20Procurement%20Desk,%20inquiring%20about%20${encodeURIComponent(product.name)}`}
+                      href={`https://wa.me/919958044704?text=Hello%20MedVenta%20Procurement%20Desk,%20inquiring%20about%20${encodeURIComponent(product.name)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       style={{
@@ -174,7 +174,7 @@ export default function SearchPage({ searchParams }: SearchPageProps) {
                 Browse All Categories
               </Link>
               <Link
-                href="https://wa.me/919958044704?text=RFQ%20Inquiry%20from%20MedVanta%20Site"
+                href="https://wa.me/919958044704?text=RFQ%20Inquiry%20from%20MedVenta%20Site"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ background: '#e99114', color: '#ffffff', padding: '10px 22px', borderRadius: '4px', fontWeight: 700, fontSize: '13.5px', textDecoration: 'none' }}
