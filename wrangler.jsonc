@@ -1,1 +1,14 @@
-{"name":"medventasite","main":".open-next/worker.js","compatibility_date":"2025-05-05","compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],"assets":{"directory":".open-next/assets","binding":"ASSETS"}}
+{
+  "name": "medventasite",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-05-05",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN": "qrgte5-fm.myshopify.com",
+    "SHOPIFY_STOREFRONT_API_VERSION": "2024-07"
+  }
+}
