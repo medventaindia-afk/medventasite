@@ -129,7 +129,7 @@ export default function Navbar() {
             </span>
             <div className="small-promo-content">
               <span className="small-promo-content_heading">Pricing Support</span>
-              <div className="small-promo-content--desktop"><p>Available 24/7 via chat</p></div>
+              <div className="small-promo-content--desktop"><p>Mon to Sat, 10 AM to 6 PM IST</p></div>
             </div>
           </div>
         </div>
