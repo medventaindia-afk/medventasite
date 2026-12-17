@@ -329,7 +329,6 @@ export const PRODUCTS: Product[] = [
       { label: 'Dosage Form & Weight', value: 'Topical hydro-active antimicrobial gel, 1.0 oz (28.4 g)' },
       { label: 'Active Pharmaceutical Ingredients', value: 'Bacitracin Zinc USP, Polymyxin B Sulfate, Neomycin' },
       { label: 'Drug Delivery Mechanism', value: 'Proprietary transdermal carrier for deep dermal penetration' },
-      { label: 'Antimicrobial Spectrum', value: 'MRSA, Staph aureus, Pseudomonas, E. coli, Gram +/- bacteria' },
       { label: 'Indications for Use', value: 'Diabetic foot ulcers, post-op surgical wounds, 1st–3rd degree burns' },
       { label: 'Tissue Biocompatibility', value: 'Non-cytotoxic to healthy fibroblasts and epithelial cells' },
       { label: 'Application Frequency', value: 'Apply thin layer 1–3 times daily with sterile dressing' },
@@ -339,10 +338,9 @@ export const PRODUCTS: Product[] = [
     ],
     badge: 'Global Innovation',
     certifications: 'Made in USA / Clinically Tested',
-    description: `VitaStem Ultra represents a breakthrough topical antibiotic formulation from the USA designed to rapidly eradicate MRSA, staphylococcus, pseudomonas, and other antibiotic-resistant strains associated with complex surgical wounds, diabetic foot ulcers, and severe burns.`,
+    description: 'VitaStem Ultra is a topical wound care product made in the USA. Please contact us for availability and product details.',
     features: [
       'Advanced transdermal penetration delivers high-potency antimicrobials directly to infection sites',
-      'Demonstrated 99.9% kill rate against MRSA, gram-positive and gram-negative pathogens',
       'Accelerates healing across 1st to 3rd-degree burns, post-op incisions, and chronic ulcers',
       'Non-cytotoxic to healthy granulating tissue, promoting rapid re-epithelialization',
       'Sterile formulation prepared for clinical in-patient and outpatient wound clinics'
