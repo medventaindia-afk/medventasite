@@ -164,7 +164,7 @@ export default function SearchPage({ searchParams }: SearchPageProps) {
               No exact product matches found for &ldquo;{query}&rdquo;
             </h2>
             <p style={{ fontSize: '14.5px', color: '#6b7280', maxWidth: '520px', margin: '0 auto 24px' }}>
-              We maintain custom institutional sourcing for over 24,000 hospital SKUs across BD, Covidien, Ethicon, Cook Medical, and Welch Allyn.
+              We maintain custom institutional sourcing for over 48,000 hospital SKUs across BD, Covidien, Ethicon, Cook Medical, and Welch Allyn.
             </p>
             <div style={{ display: 'inline-flex', gap: '12px', flexWrap: 'wrap', justifyContent: 'center' }}>
               <Link
