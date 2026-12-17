@@ -686,7 +686,7 @@ export default function BlogPostDetailPage({ params }: PageProps) {
                   </Link>
 
                   <a
-                    href={`https://wa.me/919958044704?text=${whatsappMessage}`}
+                    href={`https://wa.me/918368490741?text=${whatsappMessage}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2 w-full rounded-lg border border-emerald-300 bg-emerald-50 py-2.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 transition-colors"
