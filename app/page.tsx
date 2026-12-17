@@ -5,7 +5,7 @@ import HomeClient from '@/components/HomeClient';
 export const metadata: Metadata = {
   title: 'Medical & Surgical Supplies Supplier in India | MedVenta India',
   description:
-    'India\'s leading institutional healthcare procurement portal. Sourcing over 24,000 surgical sutures, vascular access catheters, diagnostic tubes, and clinical hospital equipment with pan-India express delivery.',
+    'India\'s leading institutional healthcare procurement portal. Sourcing over 48,000 surgical sutures, vascular access catheters, diagnostic tubes, and clinical hospital equipment with pan-India express delivery.',
   alternates: {
     canonical: 'https://www.medventa.in',
   },
