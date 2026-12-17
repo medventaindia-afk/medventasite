@@ -106,12 +106,11 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     slug: 'advanced-wound-care',
     name: 'Advanced Wound Care',
     hsnCode: '3005.90.90 / 3004.90.99',
-    clinicalApplication: 'Diabetic foot ulcers, venous stasis ulcers, surgical incision infections, second-degree burns, MRSA wound prophylaxis',
-    standards: ['US FDA 510(k) Cleared', 'ISO 13485', 'USP Antimicrobial Effectiveness Test <51>'],
+    clinicalApplication: 'Wound care (contact us for product details)',
+    standards: ['ISO 13485', 'USP Antimicrobial Effectiveness Test <51>'],
     productHandles: ['vitastem-ultra-wound-care-antibiotic-gel'],
     specsSummary: [
       { label: 'Active Delivery', value: 'Proprietary transdermal carrier targeting bacterial cell walls in <60 seconds' },
-      { label: 'Antimicrobial Spectrum', value: 'Efficacy against Gram-positive, Gram-negative, and drug-resistant MRSA/MSSA' },
       { label: 'Storage Temperature', value: '+15°C to +30°C (Stable thermal envelope, non-toxic formulation)' },
       { label: 'Packaging', value: 'Sterile 1.0 oz / 30 mL multi-dose tube with precision dispensing nozzle' }
     ],
