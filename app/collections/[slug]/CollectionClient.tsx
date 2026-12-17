@@ -162,7 +162,7 @@ export default function CollectionPage({
                 {activeCategoryObj.slug === 'all' ? 'Healthcare & Medical Products Catalog' : activeCategoryObj.name}
               </h1>
               <p style={{ margin: 0, fontSize: '14px', color: '#666', maxWidth: '700px' }}>
-                Over 24,000 World-Class Healthcare Products – Sourced Globally. Serving Hospitals, Surgical Clinics & Healthcare Institutions Across India.
+                Over 48,000 World-Class Healthcare Products – Sourced Globally. Serving Hospitals, Surgical Clinics & Healthcare Institutions Across India.
               </p>
             </div>
             <div style={{ background: '#ffffff', border: '1px solid #dcdfe4', borderRadius: '6px', padding: '6px 14px', fontSize: '13px', color: '#444' }}>
@@ -431,7 +431,7 @@ export default function CollectionPage({
               Need a product or brand not listed in the catalog?
             </h3>
             <p style={{ fontSize: '14px', color: '#cbd5e1', margin: 0, lineHeight: 1.6 }}>
-              We have direct access to over 24,000 global medical and surgical supplies. Submit your requirements list or bill of materials, and our institutional procurement team will provide a comprehensive competitive quotation.
+              We have direct access to over 48,000 global medical and surgical supplies. Submit your requirements list or bill of materials, and our institutional procurement team will provide a comprehensive competitive quotation.
             </p>
           </div>
           <div>
