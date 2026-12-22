@@ -531,7 +531,7 @@ export default function ProductDetailClient({ initialProduct }: { initialProduct
                   </button>
                   {openAccordion === 'guarantee' && (
                     <div style={{ padding: '0 0 16px 0', fontSize: '13px', color: '#555', lineHeight: 1.6 }}>
-                      {product.certifications} &bull; 100% genuine medical devices with direct manufacturer batch traceability. Compliant with CDSCO, CE, and US FDA standards.
+                      100% genuine medical devices with direct manufacturer batch traceability.
                     </div>
                   )}
                 </div>
