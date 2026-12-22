@@ -17,7 +17,7 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Sutures & Wound Closure',
     hsnCode: '9018.90.99 / 3006.10.10',
     clinicalApplication: 'General surgery, cardiovascular anastomosis, orthopedic fascia closure, sub-cuticular skin approximation',
-    standards: ['USP Gauge Sizing Standard'],
+    standards: ['USP Gauge Sizing Standard', 'ISO 13485:2016', 'CE 0123 Notified Body', 'CDSCO Class C License'],
     productHandles: ['medtronic-covidien-polysorb-suture', 'ethicon-prolene-polypropylene-suture'],
     specsSummary: [
       { label: 'Tensile Retention', value: '75% at 14d, 50% at 21d (Absorbable) / Indefinite (Prolene)' },
@@ -32,7 +32,7 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Vascular Access & Infusion',
     hsnCode: '9018.39.00',
     clinicalApplication: 'Critical care central venous monitoring, total parenteral nutrition (TPN), emergency volume resuscitation, peripheral IV access',
-    standards: ['CDC CLABSI Prevention Guidelines', 'ISO 10555-1 Intravascular Catheters'],
+    standards: ['CDC CLABSI Prevention Guidelines', 'ISO 10555-1 Intravascular Catheters', 'CDSCO Class C', 'FDA 510(k) Cleared'],
     productHandles: ['cook-medical-spectrum-triple-lumen-cvc', 'bd-insyte-autoguard-bc-shielded-catheter'],
     specsSummary: [
       { label: 'Catheter Caliber', value: '7.0 French (Fr) Triple Lumen / 18G–24G Peripheral Cannula' },
@@ -47,7 +47,7 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Laboratory Diagnostics',
     hsnCode: '9018.90.99 / 3822.00.90',
     clinicalApplication: 'Clinical biochemistry, hematology, immuno-assay testing, capillary blood sampling in neonatal/pediatric wards',
-    standards: ['ISO 6710 Blood Collection Tubes', 'CLSI Order of Draw Protocol'],
+    standards: ['ISO 6710 Blood Collection Tubes', 'CE 0123 / IVD Directive', 'CLSI Order of Draw Protocol'],
     productHandles: ['bd-vacutainer-sst-blood-collection-tubes', 'sarstedt-microvette-500-capillary-blood-tubes'],
     specsSummary: [
       { label: 'Additive Formulations', value: 'Silica clot activator with inert polymer barrier gel / K3-EDTA' },
@@ -62,7 +62,7 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Electrosurgery & Hemostasis',
     hsnCode: '9018.90.99',
     clinicalApplication: 'Monopolar cutting and coagulation, endoscopic surgical vessel occlusion, general laparoscopic hemostasis',
-    standards: ['IEC 60601-2-2 High Frequency Surgical Equipment'],
+    standards: ['IEC 60601-2-2 High Frequency Surgical Equipment', 'CE 0123', 'CDSCO Class B'],
     productHandles: ['medtronic-valleylab-electrosurgical-pencil', 'medtronic-surgiclip-titanium-clip-applier'],
     specsSummary: [
       { label: 'Electrode Blade', value: 'Hex-locking stainless steel with Edge™ anti-adherent coating' },
@@ -77,7 +77,7 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Diagnostic Instrumentation',
     hsnCode: '9018.90.19',
     clinicalApplication: 'ENT otoscopy, tympanic membrane pathology assessment, dilated/undilated ophthalmoscopic fundus examination',
-    standards: ['ISO 10942 Direct Ophthalmoscopes', 'ISO 10943 Otoscopes'],
+    standards: ['ISO 10942 Direct Ophthalmoscopes', 'ISO 10943 Otoscopes', 'CE Mark / FDA Cleared'],
     productHandles: ['welch-allyn-macroview-plus-led-otoscope', 'welch-allyn-coaxial-diagnostic-ophthalmoscope'],
     specsSummary: [
       { label: 'Illumination Tech', value: 'SureColor™ LED (3x larger field of view, true tissue color rendering)' },
@@ -92,7 +92,7 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Nephrology & Dialysis',
     hsnCode: '9018.90.31',
     clinicalApplication: 'Hemodialysis for acute renal failure (ARF) and end-stage renal disease (ESRD) in dialysis centers and ICUs',
-    standards: ['ISO 8637 Hemodialysers and Hemofilters'],
+    standards: ['ISO 8637 Hemodialysers and Hemofilters', 'CE 0123', 'CDSCO Class D High-Risk Medical Device'],
     productHandles: ['high-flux-polysulfone-dialyzer-membrane'],
     specsSummary: [
       { label: 'Membrane Polymer', value: 'Synthetic high-flux polysulfone / polyethersulfone hollow fibers' },
@@ -107,14 +107,14 @@ export const MEDICAL_CATEGORIES: MedicalCategoryData[] = [
     name: 'Advanced Wound Care',
     hsnCode: '3005.90.90 / 3004.90.99',
     clinicalApplication: 'Wound care (contact us for product details)',
-    standards: ['USP Antimicrobial Effectiveness Test <51>'],
+    standards: ['ISO 13485', 'USP Antimicrobial Effectiveness Test <51>'],
     productHandles: ['vitastem-ultra-wound-care-antibiotic-gel'],
     specsSummary: [
       { label: 'Active Delivery', value: 'Proprietary transdermal carrier targeting bacterial cell walls in <60 seconds' },
       { label: 'Storage Temperature', value: '+15°C to +30°C (Stable thermal envelope, non-toxic formulation)' },
       { label: 'Packaging', value: 'Sterile 1.0 oz / 30 mL multi-dose tube with precision dispensing nozzle' }
     ],
-    overview: 'topical therapeutic agents utilizing patented delivery technology to achieve rapid bacterial eradication and accelerate granulation in non-healing wounds.'
+    overview: 'FDA-cleared topical therapeutic agents utilizing patented delivery technology to achieve rapid bacterial eradication and accelerate granulation in non-healing wounds.'
   }
 ];
 
