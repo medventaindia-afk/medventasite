@@ -48,6 +48,8 @@ const SLUG_ALIASES: Record<string, string> = {
   'advanced-wound-care': 'wound-care',
 };
 
+const CATEGORY_INTRO: Record<string, [string, string]> = {"sutures":["Absorbable and non-absorbable sutures, with or without needles, for general surgery, orthopaedics, cardiovascular work and wound closure. Compare materials, gauges and needle types, then ask for a quote sized to your hospital or clinic.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/ETH8806H_PRI03.jpg"],"sutures-wound-closure":["Sutures and closure products for operating rooms and day-care surgery. Browse by material, size and needle type, and request bulk pricing for your institution.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/ETH8806H_PRI03.jpg"],"catheters":["Urinary and vascular catheters and related drainage products for wards, ICUs and home-care programmes. Check sizes and types before you order, and contact us for institutional supply.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/1_8b34998a-86e5-4403-97c4-4c01d476f96e.jpg"],"nephrology":["Dialysis and renal-care consumables, including vascular access accessories, for dialysis units and nephrology departments. Ask us about regular supply for your centre.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/DYNJCAPR_PRI01.jpg"],"diagnostics":["Diagnostic supplies for clinics and labs, from lancets and thermometers to point-of-care testing items. Find what your screening and sampling routine needs in one place.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/MQZ8061H_PRI01.jpg"],"laboratory-equipment":["Blood collection tubes, sampling consumables and everyday laboratory supplies for pathology labs and hospital collection centres. Request pricing for recurring orders.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/GRI455001Z_PRI01.jpg"],"surgical-supplies":["Operating-room and surgical consumables, from positioning aids to evacuator filters, for theatres and surgical centres. Tell us your monthly requirement and we will quote it.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/ALA1401007H_PRI01.jpg"],"wound-care":["Dressings for acute and chronic wounds, including foam and alginate options. Select by wound type and exudate level, and speak to us about institutional supply.","https://cdn.shopify.com/s/files/1/0007/0510/1881/products/MSC1200BH_PRI02.jpg"]};
+
 export default function CollectionPage({
   params: propParams,
   initialItems,
@@ -169,6 +171,13 @@ export default function CollectionPage({
               Showing <strong style={{ color: '#1d1d1d' }}>{filteredProducts.length}</strong> medical products{hasNext ? '+' : ''}
             </div>
           </div>
+
+      {CATEGORY_INTRO[(activeCategoryObj.slug||"").toLowerCase()] && (
+        <div style={{ display: "flex", gap: "16px", alignItems: "center", background: "#ffffff", border: "1px solid #dcdfe4", borderRadius: "6px", padding: "12px", marginTop: "16px", flexWrap: "wrap" }}>
+          <img src={CATEGORY_INTRO[(activeCategoryObj.slug||"").toLowerCase()][1]} alt={activeCategoryObj.name} loading="lazy" style={{ width: "120px", height: "120px", objectFit: "contain" }} />
+          <p style={{ margin: 0, fontSize: "14px", color: "#444", maxWidth: "720px", lineHeight: 1.6 }}>{CATEGORY_INTRO[(activeCategoryObj.slug||"").toLowerCase()][0]}</p>
+        </div>
+      )}
         </div>
       </div>
 
