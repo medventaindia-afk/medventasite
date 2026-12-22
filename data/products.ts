@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
       { label: 'Material Composition', value: 'Breathable foam, non-elastic hook-and-loop stabilization straps' },
       { label: 'Cleaning Care', value: 'Hand wash in warm water with mild detergent, air dry' }
     ],
-    certifications: 'CE / US FDA Registered Class I Medical Device',
+    certifications: '',
     description: `The 3Pp Bunion-Aider provides dynamic 3-point corrective alignment for hallux valgus (bunions). Designed by orthopedic specialists, it gently pulls the great toe into neutral alignment while relieving pressure over the first metatarsal head. Thin, breathable foam fits comfortably inside most footwear.`,
     features: [
       'Gentle 3-point leverage straightens the big toe and stabilizes the first metatarsophalangeal (MTP) joint',
@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
       { label: 'Material', value: 'Molded high-strength seamless polypropylene, latex-free' },
       { label: 'Waterproof', value: '100% waterproof for showering and hand-washing' }
     ],
-    certifications: 'CE / US FDA Medical Device',
+    certifications: '',
     description: `Oval-8 finger splints treat 6 distinct finger conditions with one versatile, low-profile design. Seamless molded plastic with smooth rounded edges provides rigid joint stabilization without bulky straps or tape. Waterproof and lightweight.`,
     features: [
       'Includes sizes 2 through 6 for comprehensive clinical sizing and treatment',
@@ -106,7 +106,7 @@ export const PRODUCTS: Product[] = [
       { label: 'Material', value: 'Molded medical polypropylene, latex-free' },
       { label: 'Waterproof', value: '100% waterproof, impervious to moisture and skin oils' }
     ],
-    certifications: 'CE / US FDA Medical Device',
+    certifications: '',
     description: `Oval-8 finger splints in larger sizes (5 to 9) designed for thumbs and larger fingers. Treats trigger finger, arthritis joint deviation, and extensor tendon injuries with comfortable, all-day support.`,
     features: [
       'Features sizes 5, 6, 7, 8, and 9 for larger digits and thumb stabilization',
@@ -137,9 +137,8 @@ export const PRODUCTS: Product[] = [
       { label: 'Packaging', value: '25 per Pack' },
       { label: 'Application', value: 'Dynamic finger extension and PIP joint flexion splinting' },
       { label: 'Material', value: 'Breathable foam-lined hook and loop strapping' },
-      { label: 'Regulatory', value: 'FDA Registered Medical Device / CE Marked' }
     ],
-    certifications: 'CE / US FDA Registered',
+    certifications: '',
     description: `3-Point Products Sling Finger allows dynamic traction and joint positioning for PIP and DIP finger rehabilitation. Soft foam lining prevents skin irritation and pressure sores during recovery from sprains, fractures, or tendon repairs.`,
     features: [
       'Pack of 25 soft, breathable finger slings for clinic and hospital physical therapy use',
@@ -173,11 +172,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Absorption Profile', value: 'Hydrolytic degradation, essentially complete in 56–70 days' },
       { label: 'Tensile Strength Retention', value: '80% at 2 weeks, 30% at 3 weeks' },
       { label: 'Sterility & Packaging', value: 'Sterile EO Gas, 36 individual sterile peel-packs per box' },
-      { label: 'Regulatory Compliance', value: 'CDSCO Class C / CE 0123 / US FDA 510(k) cleared' },
       { label: 'Country of Origin', value: 'United States (Covidien LP)' }
     ],
     badge: 'Fast Mover',
-    certifications: 'CE 0123 / US FDA / ISO 13485',
+    certifications: '',
     description: `Polysorb™ braided synthetic absorbable surgical sutures are coated with a proprietary blend of caprolactone/glycolide copolymer and calcium stearoyl lactylate. They provide predictable, reliable wound support through critical healing phases with exceptional tensile strength retention and minimal tissue drag.`,
     features: [
       'Engineered from Lactomer™ glycolide/lactide copolymer for maximum knot security',
@@ -214,11 +212,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Sterility & Shelf Life', value: 'Gamma radiation sterile, 16 months shelf life' },
       { label: 'Packaging Unit', value: '100 tubes per rack-pack / 1000 per master case' },
       { label: 'Diagnostic Applications', value: 'Clinical chemistry, immunoassay, therapeutic drug monitoring' },
-      { label: 'Regulatory Compliance', value: 'IVD Directive 98/79/EC / US FDA / CDSCO registered' },
       { label: 'Country of Origin', value: 'United States (Becton, Dickinson and Company)' }
     ],
     badge: 'Hospital Grade',
-    certifications: 'US FDA / CE Marked / IVD',
+    certifications: '',
     description: `BD Vacutainer® SST™ (Serum Separator Tubes) contain spray-coated silica to aid in clotting and an inert polymer gel barrier that forms a physical separator between serum and the cellular clot during centrifugation. This barrier prevents analyte contamination over extended storage periods.`,
     features: [
       'Inert acrylic polymer gel produces clean serum separation within 10 minutes of centrifugation',
@@ -254,11 +251,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Digital Imaging Port', value: 'iExaminer SmartBracket smartphone docking compatible' },
       { label: 'Light Transmission', value: 'High-density fiber optic ring, cool transmission, no glare' },
       { label: 'Pneumatic Otoscopy Port', value: 'Insufflator bulb attachment port included for tympanic mobility' },
-      { label: 'Certifications & Warranty', value: 'US FDA 510(k) Class I, CE Marked, 5-Year LED Warranty' },
       { label: 'Country of Origin', value: 'United States (Baxter / Welch Allyn Inc.)' }
     ],
     badge: 'Flagship Device',
-    certifications: 'US FDA 510(k) / CE Marked',
+    certifications: '',
     description: `The Welch Allyn MacroView™ Plus LED Otoscope offers three times larger viewing area for ear canal examinations compared to standard diagnostic otoscopes, with nearly the full tympanic membrane visible in one view. Compatible with the iExaminer SmartBracket for capturing and sharing digital ear images.`,
     features: [
       '3X wider viewing field than traditional otoscopes reduces need to maneuver the speculum',
@@ -294,11 +290,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Introducer Needle', value: '18G EchoTip® echogenic vascular access needle' },
       { label: 'Sterility & Unit Pack', value: 'Sterile EO barrier tray with dilator and fixation wings' },
       { label: 'Flow Rates', value: 'Distal 3200 mL/hr, Medial 1500 mL/hr, Proximal 1600 mL/hr' },
-      { label: 'Regulatory Approvals', value: 'US FDA PMA approved / CE Marked / ISO 13485' },
       { label: 'Country of Origin', value: 'United States (Cook Incorporated)' }
     ],
     badge: 'Antimicrobial',
-    certifications: 'US FDA Approved / ISO 13485',
+    certifications: '',
     description: `Cook Spectrum® central venous catheters are impregnated with a combination of minocycline and rifampin. They provide synergistic antimicrobial protection across both internal and external catheter surfaces, clinically proven to lower catheter-related bloodstream infections (CRBSI).`,
     features: [
       'Dual-agent antibiotic impregnation provides broad-spectrum gram-positive and gram-negative coverage',
@@ -372,11 +367,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Centrifugation Limit', value: 'Up to 10,000 x g for blood plasma separation' },
       { label: 'Target Patient Group', value: 'Pediatric, neonatal, oncology, and difficult venous access' },
       { label: 'Packaging Unit', value: '100 tubes per inner box / 1000 per shipping carton' },
-      { label: 'Compliance Standards', value: 'CE Marked / IVD Directive / ISO 13485 certified' },
       { label: 'Country of Origin', value: 'Germany (Sarstedt AG & Co. KG)' }
     ],
     badge: 'Precision Lab',
-    certifications: 'CE / IVD Compliant / ISO 13485',
+    certifications: '',
     description: `The Sarstedt Microvette® 500 is engineered for pediatric, geriatric, and difficult capillary blood collection. Designed with a dual-collection geometry allowing blood collection using either the pre-assembled end-to-end capillary or the gravity-drip collection rim.`,
     features: [
       'Versatile dual collection: integrated capillary for precise volume or scoop rim for free flow',
@@ -412,11 +406,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Sterility & Single Use', value: 'Sterile EO Gas, individually sealed in medical blister packs' },
       { label: 'Generator Compatibility', value: 'Compatible with Valleylab™, Force FX™, Covidien, and major ESUs' },
       { label: 'Box Quantity', value: '40 sterile pencils with holsters per box' },
-      { label: 'Certifications', value: 'US FDA 510(k), CE Marked, IEC 60601-2-2 compliant' },
       { label: 'Country of Origin', value: 'United States (Medtronic Covidien)' }
     ],
     badge: 'Operating Room',
-    certifications: 'CE Marked / US FDA',
+    certifications: '',
     description: `The Valleylab™ electrosurgical pencil is the global industry benchmark for monopolar surgical cut and coagulation. Features sealed tactile push-buttons, a non-slip ribbed barrel for ergonomics, and an included safety holster for sterile field containment.`,
     features: [
       'Dual push-button design with tactile and audible click feedback for Cut and Coagulation',
@@ -452,11 +445,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Flow Rate Capacity', value: '65 mL/min (gravity flow rate with water)' },
       { label: 'Color Coding & Standard', value: 'Pink hub, ISO 10555-1 and ISO 10555-5 compliant' },
       { label: 'Packaging Unit', value: '50 sterile units per box / 200 units per case' },
-      { label: 'Regulatory Status', value: 'US FDA 510(k), CE Marked, CDSCO Class B registered' },
       { label: 'Country of Origin', value: 'United States (Becton Dickinson)' }
     ],
     badge: 'Sharps Safety',
-    certifications: 'US FDA / CE Marked / ISO 13485',
+    certifications: '',
     description: `BD Insyte™ Autoguard™ BC shielded IV catheters feature patented Blood Control technology that reduces blood exposure by 95% during insertion, combined with push-button needle retraction that protects clinicians from occupational sharps injuries.`,
     features: [
       'Septum blood-control valve stops blood leakage from catheter hub until line is attached',
@@ -492,11 +484,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Tissue Reactivity', value: 'Minimal acute inflammatory response in vascular tissue' },
       { label: 'Tensile Strength Loss', value: 'Non-absorbable, indefinite holding strength' },
       { label: 'Sterilization & Pack', value: 'Sterile EO Gas, 36 individual foil packets per box' },
-      { label: 'Regulatory Approvals', value: 'US FDA PMA, CE 0086, CDSCO Import Registered' },
       { label: 'Country of Origin', value: 'United States (Johnson & Johnson / Ethicon)' }
     ],
     badge: 'Cardiovascular',
-    certifications: 'US FDA / CE 0086 / ISO 13485',
+    certifications: '',
     description: `Ethicon Prolene® is an isotactic crystalline stereoisomer of polypropylene non-absorbable surgical suture. Known worldwide for superior cardiovascular holding strength, minimal tissue reaction, and easy, snag-free knot tying.`,
     features: [
       'Non-absorbable monofilament delivers indefinite tensile strength support in cardiovascular sites',
@@ -532,11 +523,10 @@ export const PRODUCTS: Product[] = [
       { label: 'Pupil Examination', value: 'Facilitates easy fundus visualization through undilated pupils' },
       { label: 'Handle Compatibility', value: 'Fits all Welch Allyn 3.5 V rechargeable handles & transformers' },
       { label: 'Housing Construction', value: 'Impact-resistant polycarbonate chassis with rubber brow rest' },
-      { label: 'Quality Assurance', value: 'US FDA 510(k), CE Marked, ISO 13485 compliant' },
       { label: 'Country of Origin', value: 'United States (Baxter / Welch Allyn)' }
     ],
     badge: 'Clinical Grade',
-    certifications: 'US FDA / CE Marked',
+    certifications: '',
     description: `The Welch Allyn 3.5 V Coaxial Ophthalmoscope utilizes patented optical technology that produces a shadow-free spot and easier entry into undilated pupils. Provides 68 focusing lenses and multiple apertures for comprehensive retinal pathology assessment.`,
     features: [
       'Coaxial optical alignment produces shadow-free illumination and easier entry into small pupils',
@@ -573,10 +563,9 @@ export const PRODUCTS: Product[] = [
       { label: 'Sterilization Method', value: 'In-line sterile Steam / Gamma Radiation (Pyrogen-free)' },
       { label: 'Housing & Potting', value: 'Polypropylene casing with medical polyurethane potting' },
       { label: 'Packaging Unit', value: '24 individually sealed dialyzers per sterile box' },
-      { label: 'Regulatory Compliance', value: 'CE 0123 / ISO 13485 / CDSCO Class C registered' }
     ],
     badge: 'Renal Care',
-    certifications: 'ISO 13485 / CE Marked',
+    certifications: '',
     description: `Engineered with high-biocompatibility polysulfone capillary hollow fibers, this high-flux dialyzer delivers exceptional clearance of small molecular toxins while facilitating removal of middle molecules such as beta-2-microglobulin during hemodialysis.`,
     features: [
       'Asymmetric membrane pore distribution provides high solute flux and sharp sieving curve',
@@ -612,11 +601,10 @@ export const PRODUCTS: Product[] = [
       { label: 'MRI Compatibility', value: 'MR Conditional up to 3.0 Tesla static magnetic field' },
       { label: 'Sterility & Single Patient', value: 'Sterile EO Gas, single-patient use (no re-sterilization needed)' },
       { label: 'Box Quantity', value: '18 pre-loaded appliers per box' },
-      { label: 'Certifications', value: 'US FDA 510(k), CE Marked, ISO 13485 compliant' },
       { label: 'Country of Origin', value: 'United States (Medtronic Covidien)' }
     ],
     badge: 'Surgery',
-    certifications: 'US FDA / CE Marked',
+    certifications: '',
     description: `The Surgiclip™ automatic clip applier contains 20 pre-loaded medical-grade titanium clips for rapid, dependable vessel occlusion during open surgical procedures. Designed with automatic feeding and tactile closure feedback.`,
     features: [
       'Pre-loaded with 20 chevron-shaped titanium clips for continuous vessel ligation without reload',
