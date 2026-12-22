@@ -325,7 +325,7 @@ export async function getLiveShopifyProductAsLocalProduct(
     const primaryImage = sp.featuredImage?.url || images[0] || fallbackImage;
     const cleanDescription =
       stripHtmlTags(sp.descriptionHtml || sp.description || '') ||
-      `${sp.title} supplied directly for hospital and institutional clinical procurement across India with CDSCO compliance and GST tax invoice support.`;
+      `${sp.title} supplied directly for hospital and institutional clinical procurement across India with GST tax invoice support.`;
 
     const technicalSpecs = parseTechnicalSpecs(
       sp.descriptionHtml || '',
@@ -356,7 +356,7 @@ export async function getLiveShopifyProductAsLocalProduct(
           : undefined,
       specs: `${category} | SKU: ${sku}${firstVariant?.title && firstVariant.title !== 'Default Title' ? ` | ${firstVariant.title}` : ''}`,
       technicalSpecs,
-      certifications: 'US FDA / CE Marked / CDSCO Import Compliant Medical Device',
+      certifications: '',
       description: cleanDescription,
       features,
       image: primaryImage,
@@ -409,7 +409,7 @@ export async function getLiveShopifyProductAsLocalProduct(
           : undefined,
       specs: `${category} | SKU: ${sku}${v0?.title && v0.title !== 'Default Title' ? ` | ${v0.title}` : ''}`,
       technicalSpecs,
-      certifications: 'US FDA / CE Marked / CDSCO Import Compliant Medical Device',
+      certifications: '',
       description: cleanDescription,
       features: [
         `Authentic ${vendor} clinical medical product with verified batch traceability`,
