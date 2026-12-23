@@ -10,7 +10,7 @@ export default function MedicalSchema() {
     logo: 'https://medventa.in/logo.png',
     description: 'Premier B2B healthcare distributor and medical equipment supplier in India, providing over 48,000 surgical supplies, sutures, lab consumables, catheters, and advanced wound care products to hospitals and clinics across Delhi NCR, Mumbai, Bengaluru, and pan-India.',
     telephone: '+918368490741',
-    email: 'medventaindia@gmail.com',
+    email: 'info@medventa.in',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'M-135, 2nd Floor, Connaught Place',
