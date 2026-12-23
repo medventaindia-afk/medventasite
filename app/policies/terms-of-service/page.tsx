@@ -60,7 +60,7 @@ export default function TermsOfServicePage() {
 
             <h2>10. Contact Us</h2>
             <p>If you have any questions about these Terms, please contact us at:<br />
-            Email: info@medventa.in<br />
+            Email: info@medventa.in<br />Support: support@medventa.in<br />Sales: anshika@medventa.in<br />
             Phone: +91 8368490741<br />
             Address: M-135, 2nd Floor, Connaught Place, New Delhi – 110001, India</p>
 
