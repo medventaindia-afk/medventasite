@@ -82,7 +82,7 @@ export default function Footer() {
               <div className="site-footer-block-item site-footer-block-rich-text">
                 <h2 className="site-footer-block-title">Business Information</h2>
                 <div className="site-footer-block-content rte">
-                  <p>Address: M-135, 2nd Floor, Connaught Place, New Delhi – 110001, India<br /><br />Phone: +91 8368490741<br />Email: medventaindia@gmail.com</p>
+                  <p>Address: M-135, 2nd Floor, Connaught Place, New Delhi – 110001, India<br /><br />Phone: +91 8368490741<br />Email: info@medventa.in</p>
                   <p><br />Business Hours:<br />Monday – Saturday: 10:00 AM – 6:00 PM (IST)<br />Closed on Sundays and Public Holidays<br /><br /></p>
                 </div>
               </div>
