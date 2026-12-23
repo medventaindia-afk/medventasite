@@ -299,7 +299,7 @@ function parseTechnicalSpecs(
 
 export async function getLiveShopifyProductAsLocalProduct(
   handle: string
-): Promise<(Product & { variantId?: string }) | null> {
+): Promise<(Product & { variantId?: string; variants?: Array<{ id: string; title: string; price: number; sku: string; available: boolean }> }) | null> {
   const fallbackImage =
     'https://www.medventa.in/cdn/shop/files/ChatGPT_Image_Aug_13_2025_02_02_46_PM_1536x564.png';
 
@@ -362,7 +362,7 @@ export async function getLiveShopifyProductAsLocalProduct(
       image: primaryImage,
       gallery: images.length ? images : [primaryImage],
       inStock: sp.availableForSale !== false,
-      variantId: firstVariant?.id,
+      variantId: firstVariant?.id, variants: (sp.variants?.edges || []).map((e) => ({ id: e.node.id, title: e.node.title, price: parseFloat(e.node.price?.amount || '0'), sku: e.node.sku || '', available: e.node.availableForSale !== false })),
     };
   }
 
