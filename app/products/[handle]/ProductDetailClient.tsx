@@ -63,7 +63,7 @@ export default function ProductDetailClient({ initialProduct }: { initialProduct
   const handle = decodeURIComponent(rawHandle);
   const { addToCart } = useCart();
 
-  const product: Product = initialProduct || getProductByHandle(handle) || PRODUCTS[0];
+  const baseProduct: any = initialProduct || getProductByHandle(handle) || PRODUCTS[0]; const variantOptions: Array<{ id: string; title: string; price: number; sku: string; available: boolean }> | null = Array.isArray(baseProduct.variants) && baseProduct.variants.length > 1 ? baseProduct.variants : null; const [selectedVariantId, setSelectedVariantId] = useState<string>(variantOptions ? variantOptions[0].id : ''); const selectedVariant = variantOptions ? (variantOptions.find((v) => v.id === selectedVariantId) || variantOptions[0]) : null; const product: Product = selectedVariant ? ({ ...baseProduct, price: selectedVariant.price, compareAtPrice: undefined, sku: selectedVariant.sku || baseProduct.sku, variantId: selectedVariant.id } as Product) : (baseProduct as Product); const cartProduct: Product = selectedVariant ? ({ ...product, id: baseProduct.id + '::' + selectedVariant.id, name: baseProduct.name + ' - ' + selectedVariant.title } as Product) : product;
 
   const [selectedImage, setSelectedImage] = useState<string>(product.image);
   const [quantity, setQuantity] = useState<number>(1);
@@ -88,11 +88,11 @@ export default function ProductDetailClient({ initialProduct }: { initialProduct
   const relatedProducts = PRODUCTS.filter((p) => p.id !== product.id).slice(0, 4);
 
   const handleAddToCart = () => {
-    addToCart(product, quantity);
+    addToCart(cartProduct, quantity);
   };
 
   const handleBuyItNow = () => {
-    addToCart(product, quantity);
+    addToCart(cartProduct, quantity);
     router.push('/checkout');
   };
 
@@ -302,7 +302,7 @@ export default function ProductDetailClient({ initialProduct }: { initialProduct
               </div>
 
               {/* Purchase Controls (Shopify D2C Standard) */}
-              <div style={{ marginBottom: '24px' }}>
+              <div style={{ marginBottom: '24px' }}>{variantOptions && (<div style={{ marginBottom: '16px' }}><div style={{ fontSize: '13px', fontWeight: 600, color: '#444', marginBottom: '8px' }}>Select quantity:</div><div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>{variantOptions.map((v) => (<button key={v.id} type="button" onClick={() => setSelectedVariantId(v.id)} style={{ padding: '10px 14px', borderRadius: '6px', border: v.id === selectedVariant?.id ? '2px solid #3C9342' : '1px solid #d1d5db', background: v.id === selectedVariant?.id ? '#f0f9f1' : '#ffffff', fontSize: '13px', fontWeight: 600, color: '#1d1d1d', cursor: 'pointer', textAlign: 'left' }}>{v.title}<div style={{ fontSize: '12px', fontWeight: 500, color: '#666' }}>{formatINR(v.price)} + GST</div></button>))}</div></div>)}
                 <div style={{ display: 'flex', gap: '14px', alignItems: 'center', marginBottom: '14px' }}>
                   <span style={{ fontSize: '13px', fontWeight: 600, color: '#444' }}>Quantity:</span>
                   <div style={{
