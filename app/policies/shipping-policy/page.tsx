@@ -49,11 +49,11 @@ export default function ShippingPolicyPage() {
             <p>We work with reputed logistics partners including BlueDart, Delhivery, Ecom Express, and specialized medical logistics providers for cold-chain shipments.</p>
 
             <h2>Damaged in Transit</h2>
-            <p>If your shipment arrives damaged, please refuse delivery and immediately contact us at support@medventa.in or +91 8368490741. Photographs of the damaged packaging must be shared within 24 hours of delivery.</p>
+            <p>If your shipment arrives damaged, please refuse delivery and immediately contact us at info@medventa.in, support@medventa.in or anshika@medventa.in, or on +91 8368490741. Photographs of the damaged packaging must be shared within 24 hours of delivery.</p>
 
             <h2>Contact</h2>
             <p>For shipping-related queries:<br />
-            Email: support@medventa.in<br />
+            Email: info@medventa.in<br />Support: support@medventa.in<br />Sales: anshika@medventa.in<br />
             Phone: +91 8368490741<br />
             Hours: Monday–Saturday, 10:00 AM – 6:00 PM IST</p>
           </div>
