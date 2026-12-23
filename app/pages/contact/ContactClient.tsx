@@ -117,7 +117,7 @@ export default function ContactPage() {
                 </p>
                 <p>
                   <strong>Email:</strong>{' '}
-                  <a href="mailto:medventaindia@gmail.com" style={{ color: '#046e82' }}>medventaindia@gmail.com</a>
+                  <a href="mailto:info@medventa.in" style={{ color: '#046e82' }}>info@medventa.in</a><br /><strong>Orders &amp; support:</strong>{' '}<a href="mailto:support@medventa.in" style={{ color: '#046e82' }}>support@medventa.in</a><br /><strong>Sales:</strong>{' '}<a href="mailto:anshika@medventa.in" style={{ color: '#046e82' }}>anshika@medventa.in</a>
                 </p>
                 <p>
                   <strong>WhatsApp:</strong>{' '}
