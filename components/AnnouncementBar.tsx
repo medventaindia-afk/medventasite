@@ -21,7 +21,7 @@ export default function AnnouncementBar() {
           margin: 0,
         }}
       >
-        All Products Made in USA | Proudly Serving Healthcare Needs Across India –{' '}
+        All Products Made in USA | Proudly Serving Healthcare Needs Across India and Overseas –{' '}
         <Link
           href="/pages/contact"
           style={{
