@@ -512,7 +512,7 @@ function B2BQuoteForm() {
                 Medventa Institutional Procurement Division
               </p>
               <p>M-135, 2nd Floor, Connaught Place, New Delhi – 110001, India</p>
-              <p><strong>Email:</strong> medventaindia@gmail.com</p>
+              <p><strong>Email:</strong> anshika@medventa.in</p>
               <p><strong>Desk Hours:</strong> Mon – Sat: 10:00 AM – 6:00 PM IST</p>
             </div>
 
