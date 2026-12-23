@@ -830,7 +830,7 @@ export default function ProductDetailClient({ initialProduct }: { initialProduct
               <span style={{ fontSize: '24px' }}>✉️</span>
               <div>
                 <div style={{ fontWeight: 700, fontSize: '14px', color: '#1d1d1d' }}>Email Us</div>
-                <div style={{ fontSize: '12px', color: '#666' }}>medventaindia@gmail.com</div>
+                <div style={{ fontSize: '12px', color: '#666' }}>info@medventa.in</div>
               </div>
             </div>
 
