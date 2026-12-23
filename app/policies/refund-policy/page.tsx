@@ -45,7 +45,7 @@ export default function RefundPolicyPage() {
             <h2>Refund Process</h2>
             <p>To initiate a return or refund:</p>
             <ol>
-              <li>Contact us within 7 days of delivery at medventaindia@gmail.com or +91 8368490741</li>
+              <li>Contact us within 7 days of delivery at support@medventa.in or +91 8368490741</li>
               <li>Provide your order number, item description, and reason for return with photographic evidence</li>
               <li>Our quality team will review your request within 2 business days</li>
               <li>Upon approval, arrange return shipment (we provide prepaid labels for eligible returns)</li>
@@ -63,7 +63,7 @@ export default function RefundPolicyPage() {
 
             <h2>Contact</h2>
             <p>For refund-related queries:<br />
-            Email: medventaindia@gmail.com<br />
+            Email: support@medventa.in<br />
             Phone: +91 8368490741<br />
             Hours: Monday–Saturday, 10:00 AM – 6:00 PM IST</p>
           </div>
